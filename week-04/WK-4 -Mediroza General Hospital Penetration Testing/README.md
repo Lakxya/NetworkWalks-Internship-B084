@@ -365,10 +365,15 @@ The database backup analysis revealed two relevant tables:
 
 # Evidence and Screenshots
 
-### 1. Hash Identification
-
 #### M1 - Found Password
 ![M1 Found Password](<./screenshots/M1/m1-found password.png>)
+
+#### DB-BACKUP
+![db-backup](<./screenshots/M1/old.png>)
+
+
+### 1. Hash Identification
+
 
 #### Hash of Patient Report 3
 ![Hash of Patient 3](<./screenshots/M1/hash of Patient 3.png>)
@@ -432,6 +437,7 @@ The database backup analysis revealed two relevant tables:
 
 #### Unlocked Metadata 3
 ![Unlocked Metadata 3](<./screenshots/M1/unlocked metadata 3.png>)
+
 ---
 
 # Lessons Learned

@@ -509,7 +509,10 @@ The following evidence was collected:
 ### 17. Response Verification
 ![Response Verification](<../screenshots/M1/Response Verification.png>)
 
-### 18. Database Backup
+### 18. DB-BACKUP
+![db-backup](<../screenshots/M1/old.png>)
+
+### 19. Database Backup
 ![Database backup](<./screenshots/M1/db_backup.png>)
 
 # 10. Database Backup Analysis
