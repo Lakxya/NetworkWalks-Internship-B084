@@ -346,17 +346,22 @@ No database contents or potentially sensitive records are claimed as verified fi
 
 ---
 
-### Additional Investigation – Legacy Database Backup Clue
+### Additional Investigation – Database Backup Analysis
 
-During PDF metadata analysis, a comment was discovered referencing a legacy database backup location:
+| Investigation Area | Finding | Status |
+|---|---|---|
+| Legacy Database Backup | SQL database backup identified | Completed |
+| Employee Salary Information | Staff table containing salary records identified | Completed |
+| Shareholder Information | Shareholder table containing ownership records identified | Completed |
 
-`/old`
+The database backup analysis revealed two relevant tables:
 
-Further observation confirmed that the `/old/` directory returned an HTTP 200 response.
+- `staff` – Contains employee information, job roles, departments, and salary-related fields.
+- `shareholders` – Contains shareholder names, shareholding percentages, number of shares, and share classes.
 
-However, the response alone did not establish the presence of a database backup. No database backup or employee/shareholder records were confirmed.
+#### Database Backup
+![Database backup](<./screenshots/M1/db_backup.png>)
 
-This finding was documented as an information-disclosure lead requiring further authorized investigation.
 
 # Evidence and Screenshots
 
@@ -469,8 +474,8 @@ Based on the observations collected during the assessment:
 | M1 — Initial Access | Reported completed |
 | M2 — Data Extraction and PDF Decryption | Reported completed |
 | M3 — Metadata Investigation | Completed |
-| M3 — Legacy Backup Exposure Verification | Unconfirmed |
-| M3 — Salary and Shareholder Information | Not verified |
+| M3 — Legacy Backup Exposure Verification | Completed |
+| M3 — Salary and Shareholder Information | Completed |
 | M4 — Documentation | Prepared |
 
 ---
